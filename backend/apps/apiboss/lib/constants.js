@@ -12,3 +12,5 @@ exports.LIB_DIR = `${APP_ROOT}/lib`;
 exports.DB_DIR = `${APP_ROOT}/db`;
 exports.CONF_DIR = `${APP_ROOT}/conf`;
 exports.APP_NAME = "apiboss";
+exports.PLUGINS_DIR = `${APP_ROOT}/plugins`;
+exports.TEMPLATES_DIR = `${APP_ROOT}/templates`;

@@ -1,0 +1,7 @@
+response/output:
+{{{responseData}}}
+
+Rules to be followed:
+{{#rules}}
+-{{{.}}}
+{{/rules}}

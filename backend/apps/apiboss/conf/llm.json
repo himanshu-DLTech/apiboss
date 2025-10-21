@@ -1,0 +1,21 @@
+{
+    "protocol": "https",
+    "host": "apiboss.org",
+    "port": 443,
+    "path": "/tekmonks.com/v1/chat/completions",
+    "method": "POST",
+    "model": "gpt-4o-mini",
+    "systemPrompt": "You are a helpful assistant for the AIWall API service. Your task is to restrict the api request or response based on the provide rules and guidelines. Output Case 1: If the request is valid, respond with <approved>true</approved>. Case 2: If the request violates any rules, respond with <approved>false</approved><reason>[A short message that which rule is not followed]</reason>. Always ensure compliance with usage policies and ethical guidelines.",
+    "headers": {
+        "Content-Type": "application/json",
+        "x-api-key": "6c1fcadd-dcf0-40b9-ac90-fa4d24c08b46",
+        "api-key": "3d4900d278e13fb8f799d4f10aad58c1aa30bb075a83f477b84da5f48bc0921af74df99d74fa6fd5bd950d7e0982c85c4701b0079d197c7493c708"
+    },
+    "additionalParams": {
+        "temperature": 0.2,
+        "max_tokens": 500,
+        "stream": false,
+        "presence_penalty": 0,
+        "frequency_penalty": 0
+    }
+}

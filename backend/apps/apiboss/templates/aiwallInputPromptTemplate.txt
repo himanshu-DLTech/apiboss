@@ -1,0 +1,7 @@
+request:
+{{{requestData}}}
+
+Rules to be followed:
+{{#rules}}
+-{{{.}}}
+{{/rules}}
